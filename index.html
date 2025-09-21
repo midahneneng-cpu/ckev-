@@ -1,0 +1,189 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Ckev - Tirai Elegan untuk Rumah Anda</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+  <style>
+    html { scroll-behavior: smooth; }
+    .btn-hover { transition: all 0.3s ease; }
+    .btn-hover:hover { transform: translateY(-3px) scale(1.05); box-shadow: 0 10px 20px rgba(0,0,0,0.2); }
+    .animated-bg {
+      background: linear-gradient(-45deg, #e0f7fa, #f1f8e9, #fff3e0, #fce4ec);
+      background-size: 400% 400%;
+      animation: gradientMove 15s ease infinite;
+    }
+    @keyframes gradientMove {
+      0% { background-position: 0% 50%; }
+      50% { background-position: 100% 50%; }
+      100% { background-position: 0% 50%; }
+    }
+    #lightboxImage { opacity: 0; transform: scale(0.95); transition: opacity 0.5s ease, transform 0.5s ease; }
+    #lightboxImage.show { opacity: 1; transform: scale(1); }
+    #lightboxThumbnails img {
+      width: 60px; height: 60px; object-fit: cover; border-radius: 8px;
+      cursor: pointer; opacity: 0.6; transition: transform 0.2s, opacity 0.2s;
+    }
+    #lightboxThumbnails img.active {
+      border: 2px solid #fff; opacity: 1; transform: scale(1.1);
+    }
+  </style>
+</head>
+<body class="bg-gray-50 text-gray-800 font-sans">
+
+  <!-- Navbar -->
+  <header class="bg-white shadow sticky top-0 z-50">
+    <div class="max-w-7xl mx-auto flex justify-between items-center p-4">
+      <h1 class="text-2xl font-bold text-blue-700 tracking-wide">🌟 Ckev Tirai</h1>
+      <nav class="space-x-6 font-medium">
+        <a href="#home" class="hover:text-blue-700">Home</a>
+        <a href="#about" class="hover:text-blue-700">Tentang</a>
+        <a href="#keunggulan" class="hover:text-blue-700">Keunggulan</a>
+        <a href="#promo" class="hover:text-blue-700">Promo</a>
+        <a href="#product" class="hover:text-blue-700">Produk</a>
+        <a href="#galeri" class="hover:text-blue-700">Galeri</a>
+        <a href="#testimoni" class="hover:text-blue-700">Testimoni</a>
+        <a href="#faq" class="hover:text-blue-700">FAQ</a>
+        <a href="#contact" class="hover:text-blue-700">Kontak</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Hero -->
+  <section id="home" class="relative h-[90vh] flex items-center justify-center text-center text-white">
+    <img src="https://images.unsplash.com/photo-1615874959474-d609969a0f2a?w=1600&auto=format&fit=crop&q=60" class="absolute inset-0 w-full h-full object-cover">
+    <div class="absolute inset-0 bg-black bg-opacity-50"></div>
+    <div class="relative z-10 max-w-2xl px-4" data-aos="fade-down">
+      <h2 class="text-5xl font-bold mb-4 drop-shadow-lg">Ckev - Tirai Modern & Elegan</h2>
+      <p class="text-lg mb-6 drop-shadow">Hadirkan keindahan dan kenyamanan di rumah Anda dengan tirai berkualitas tinggi.</p>
+      <div class="flex justify-center gap-4">
+        <a href="#product" class="btn-hover bg-white text-blue-600 font-semibold px-6 py-3 rounded-full shadow">Lihat Koleksi Tirai</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Tentang -->
+  <section id="about" class="py-16 max-w-6xl mx-auto px-4">
+    <div class="grid md:grid-cols-2 gap-8 items-center">
+      <img src="https://images.unsplash.com/photo-1600585154526-990dced4db0d?w=800&auto=format&fit=crop&q=60" class="rounded-lg shadow-lg" data-aos="fade-right">
+      <div data-aos="fade-left">
+        <h3 class="text-3xl font-bold mb-4">Tentang Ckev</h3>
+        <p>Kami menghadirkan tirai elegan dengan desain modern dan material premium untuk mempercantik ruangan Anda.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Keunggulan -->
+  <section id="keunggulan" class="py-16 bg-gray-100">
+    <div class="max-w-6xl mx-auto px-4 text-center">
+      <h3 class="text-3xl font-bold mb-8">Keunggulan Produk Kami</h3>
+      <div class="grid md:grid-cols-3 gap-8">
+        <div class="p-6 bg-white rounded-lg shadow" data-aos="zoom-in">✨ Desain Modern</div>
+        <div class="p-6 bg-white rounded-lg shadow" data-aos="zoom-in">🪟 Material Premium</div>
+        <div class="p-6 bg-white rounded-lg shadow" data-aos="zoom-in">⚡ Pemasangan Mudah</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Promo -->
+  <section id="promo" class="py-16 text-center bg-gradient-to-r from-blue-500 to-purple-500 text-white">
+    <h3 class="text-3xl font-bold mb-4">Promo Spesial!</h3>
+    <p class="mb-6">Dapatkan diskon hingga 30% untuk pembelian bulan ini.</p>
+    <a href="#product" class="btn-hover bg-white text-blue-600 font-semibold px-6 py-3 rounded-full">Belanja Sekarang</a>
+  </section>
+
+  <!-- Produk -->
+  <section id="product" class="py-16 max-w-6xl mx-auto px-4">
+    <h3 class="text-3xl font-bold mb-8 text-center">Produk Kami</h3>
+    <div class="grid md:grid-cols-3 gap-8">
+      <div class="bg-white shadow rounded-lg overflow-hidden" data-aos="fade-up">
+        <img src="https://images.unsplash.com/photo-1505691938895-1758d7feb511?w=800&auto=format&fit=crop&q=60" class="w-full h-56 object-cover">
+        <div class="p-4">
+          <h4 class="font-bold">Tirai Minimalis</h4>
+        </div>
+      </div>
+      <div class="bg-white shadow rounded-lg overflow-hidden" data-aos="fade-up" data-aos-delay="100">
+        <img src="https://images.unsplash.com/photo-1560185008-5b7e87c6a8f9?w=800&auto=format&fit=crop&q=60" class="w-full h-56 object-cover">
+        <div class="p-4">
+          <h4 class="font-bold">Tirai Elegan</h4>
+        </div>
+      </div>
+      <div class="bg-white shadow rounded-lg overflow-hidden" data-aos="fade-up" data-aos-delay="200">
+        <img src="https://images.unsplash.com/photo-1628744449976-8dbe0d274a15?w=800&auto=format&fit=crop&q=60" class="w-full h-56 object-cover">
+        <div class="p-4">
+          <h4 class="font-bold">Tirai Premium</h4>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Galeri -->
+  <section id="galeri" class="py-16 bg-gray-100">
+    <div class="max-w-6xl mx-auto px-4 text-center">
+      <h3 class="text-3xl font-bold mb-8">Galeri</h3>
+      <div class="relative w-full max-w-3xl mx-auto">
+        <img id="galleryImage" src="https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?w=1200&auto=format&fit=crop&q=60" class="rounded-lg shadow-lg w-full h-80 object-cover">
+      </div>
+    </div>
+  </section>
+
+  <!-- Testimoni -->
+  <section id="testimoni" class="py-16 max-w-6xl mx-auto px-4 text-center">
+    <h3 class="text-3xl font-bold mb-8">Testimoni Pelanggan</h3>
+    <div class="grid md:grid-cols-2 gap-8">
+      <blockquote class="p-6 bg-white rounded-lg shadow" data-aos="fade-right">“Tirainya sangat bagus dan elegan!” – Rina</blockquote>
+      <blockquote class="p-6 bg-white rounded-lg shadow" data-aos="fade-left">“Pelayanan cepat, kualitas oke banget.” – Andi</blockquote>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" class="py-16 bg-gray-100">
+    <div class="max-w-4xl mx-auto px-4">
+      <h3 class="text-3xl font-bold mb-8 text-center">FAQ</h3>
+      <div class="space-y-4">
+        <details class="bg-white p-4 rounded shadow">
+          <summary class="font-semibold">Apakah tirai mudah dipasang?</summary>
+          <p>Ya, pemasangan sangat mudah dan cepat.</p>
+        </details>
+        <details class="bg-white p-4 rounded shadow">
+          <summary class="font-semibold">Apakah tersedia custom ukuran?</summary>
+          <p>Tentu, kami menyediakan layanan custom sesuai kebutuhan Anda.</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <!-- Kontak -->
+  <section id="contact" class="py-16 max-w-6xl mx-auto px-4 text-center">
+    <h3 class="text-3xl font-bold mb-8">Hubungi Kami</h3>
+    <p class="mb-4">📞 0812-3456-7890</p>
+    <p class="mb-4">📧 support@cekvtirai.com</p>
+  </section>
+
+  <!-- Footer -->
+  <footer class="bg-gray-900 text-white text-center py-6">
+    <p>&copy; 2025 Ckev Tirai. Semua Hak Dilindungi.</p>
+  </footer>
+
+  <!-- Scripts -->
+  <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+  <script>
+    AOS.init({ duration: 1000, once: true });
+
+    // Galeri slider
+    const images = [
+      "https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?w=1200&auto=format&fit=crop&q=60",
+      "https://images.unsplash.com/photo-1617104678098-fbc7eb1a40f0?w=1200&auto=format&fit=crop&q=60",
+      "https://images.unsplash.com/photo-1628744449976-8dbe0d274a15?w=1200&auto=format&fit=crop&q=60"
+    ];
+    let index = 0;
+    setInterval(() => {
+      index = (index + 1) % images.length;
+      document.getElementById("galleryImage").src = images[index];
+    }, 3000);
+  </script>
+
+</body>
+</html>
